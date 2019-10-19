@@ -13,5 +13,5 @@ Num2	                  Número2	   Decimal     30[(n-n)]
 Num3	                  Número3	   Decimal     30[(n-n)]
 Num4	                  Número4	   Decimal     30[(n-n)]
 Num5	                  Número5	   Decimal     30[(n-n)]
+Sum                       Suma             Decimal     30[(n-n)]
 Resu	                 Resultado	   Decimal     30[(n-n)]
-
