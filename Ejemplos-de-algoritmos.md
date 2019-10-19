@@ -77,7 +77,7 @@ ALGORITMO 4
 •	Proponer al menos 3 algoritmos que resuelvan problemas matemáticos. 
 
 ALGORITMO 1.
-	-Suma de números decimales.
+	-Suma de 5 números decimales.
 1.	Inicio.
 2.	Observar el problema.
 3.	Ubicar los datos o números.
