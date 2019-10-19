@@ -100,7 +100,7 @@ ALGORITMO 2.
 10.	Fin
 
 ALGORITMO 3.
-	-Encontrar el perímetro de un circulo
+	-Encontrar el área de un circulo
 1.	Inicio.
 2.	Observar la figura.
 3.	Colocar el valor de pi.
