@@ -60,6 +60,7 @@ Esta bien determinada por tanto si puede ser una variable.
 h)2013Discountyear
 Por la gramática una variable no puede empezar con un carácter numérico.
 
+
 2.Si productCost y productPrice son variables numéricas y productName es una variable
 de cadena, ¿cuáles de las siguientes declaraciones son asignaciones válidas? Si una
 declaración no lo es, explique por qué no.
