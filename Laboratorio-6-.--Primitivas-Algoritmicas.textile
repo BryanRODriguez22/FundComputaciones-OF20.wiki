@@ -1,0 +1,175 @@
+Del Libro de Mancilla pág 60 , convertir los ejercicios del 3.7 al 3.15 en miniespecificaciones.
+
+Ejemplo 3.7 Cálculo del área de un triángulo.
+INICIO.
+//Declaración de Variables.//
+base,area,altura,d(0-n)
+//Inicialización de variables//
+base <- 0
+area <- 0
+altura <- 0
+//Entrada de Datos//
+<<Ingresar el valor de la base del triángulo.
+>>base
+<<Ingresar el valor de la altura del triángulo.
+>>altura
+//Proceso de Datos//
+area <- ((base * altura)/2))
+//Salida de datos//
+<<"El área del triangulo es: " + área
+FIN
+
+Ejemplo 3.8 Cálculo de la longitud de una circunferencia de radio r
+INICIO
+// Declaración de Variables//
+radio,longitd,d(0-n)
+pi(3.14)
+//Inicializacion de Variables//
+radio <- 0
+longitud <- 0
+pi <- 3.1416
+//Entrada de Datos//
+<<Ingresar el valor del radio del circulo.
+>>radio
+//Proceso de Datos//
+longitud <- (2(pi*radio))
+//Salida de Datos//
+<<"La longitud de la circunferencia es:" + longitud
+FIN.
+
+Ejemplo 3.9 Cálculo del volumen de un cono
+INICIO.
+//Declaración de Variables//
+radio, gener,altura,volumen,d(0-n)
+pi(3.1416)
+//Inicializacion de Variables//
+radio <- 0
+gener <- 0
+altura <- 0
+volumen <- 0
+pi <- 3.1416
+//Proceso de Datos//
+gener <- (((altura * altura)-(radio * radio))^(0.5))
+volumen <- ( pi * (radio * radio) * altura)/3
+//Salida de Datos//
+<<"La volumen del cono es:" + longitud
+FIN.
+
+Ejemplo 3.10 Número total de conexiones entre los servidores de una red
+INICIO
+//Declaración de Variables//
+num_ser,num_c,d(0-n)
+//Inicialización de varaibles//
+num_ser <- 0
+num_c <- 0
+//Entrada de Datos//
+<< Ingresar el numero de servidores que existen
+>>num_ser
+//Proceso de Datos//
+num_c <- ((num_ser * (num_ser - 1)/2)
+//Salida de Datos//
+<<"El numero de conexiones posibles con :" +num_ser + "servidores" + "es:" + num_c.
+FIN
+
+Ejemplo 3.11 Cálculo del número de metros cúbicos contaminados por una pila
+INICIO
+//Declaración de Variables//
+perso,metroscon,d(0-n)
+//Inicializacion de Variables//
+perso <- 0
+metrsocon <- 0
+//Entrada de Datos//
+<<Ingresar el numero de personas
+>>perso
+//Proceso de Datos//
+metroscon <- (4 * 175 * perso)
+//Salida de Datos//
+<< perso + "millones de personas, contaminan:" + metroscon + "metros cubicos"
+FIN.
+
+Ejemplo 3.12 Cálculo de la resistencia total de un circuito en paralelo
+INICIO
+//Declaración de Variables//
+R1,R2,RT,d(0-n)
+//Inicializacion de Variables//
+R1 <- 0
+R2 <- 0
+RT <- 0
+//Entrada de Datos//
+<<Ingrese el valor de la primera resistencia
+>>R1
+<<Ingrese el valor de la segunda resistencia
+>>R2
+//Proceso de Datos//
+RT <- (1/((1/R1) + (1/R2)))
+//Salida de Datos//
+<<"La resistencia total es: " + RT 
+FIN
+
+Ejemplo 3.13 Área del trapecio circular 
+INICIO
+//Declaración de Variables//
+R_may,R_men,g,area,d(n-n)
+pi,(3.1416)
+//Inicializacion de Variables//
+R_may <- 0
+R_men <- 0
+g <- 0
+area <- 0
+pi <- 3.1416
+//Entrada de Datos//
+<<Ingresar el valor del radio mayor
+>>R_may
+<<Ingresar el valor del radio menor
+>>R_men
+<<Ingresar la amplitud en grados
+>>g
+//Proceso de datos//
+area <- (Pi* (R_may * R_may) − (R_men * R_men) × g)/360)
+//Salida de Datos
+<<"El área del trapecio circular es: " + area
+FIN.
+
+Ejemplo 3.14 Cálculo del valor presente
+INICIO
+//Declaración de Variables//
+cap,in, valor,d(0-n)
+tiem, i(0-n)
+//Inicializacion de Variables//
+cap <- 0
+in <- 0
+tiem <- 0
+valor <- 0
+//Entrada de Datos//
+<<Ingrese el capital
+>>cap
+<<Ingresar el Interes
+>>in
+>>Ingresar el numero de años
+>>tiem
+//Proceso de Datos//
+valor <- ((cap/(1 + in)) ∗ ∗ tiem)
+//Salida de Datos//
+<<"El valor presente de la inversion es: " + valor
+FIN
+
+Ejemplo 3.15 Método de ciframiento del Caesar.
+INICIO
+//Declaracion de Variables//
+d,c,n, d(0-n)
+//Inicializacion de Variables//
+d <- 0
+c <- 0
+n <- 0
+//Entrada de Datos//
+<<Ingresar el valor de d
+>>d
+<<Ingresar el desplazamiento
+>>n
+//Proceso de Datos//
+c <- ((d + n)mod 10)
+//Salida de Datos//
+<<"El dígito de entrada: " + d
+<<"Cifrado con el método del César con un desplazamiento:" + d
+<<"El dígito cifrado: " + c
+FIN
