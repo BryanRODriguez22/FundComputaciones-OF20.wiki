@@ -1,6 +1,6 @@
 Trabajo Extra-clase 2
 
--Desarrollar los ejercicios de libro Felipe Ramírez. Capítulo 5 , pág. 83- Ejercicios 05.01 – 05.02 (1,2 y 3)
++ Desarrollar los ejercicios de libro Felipe Ramírez. Capítulo 5 , pág. 83- Ejercicios 05.01 – 05.02 (1,2 y 3)
 Ejercicio 05.01
 
 Resuelva las expresiones, una por una, en orden de precedencia.Subraye en cada línea la expresión que ha de resolverse.
