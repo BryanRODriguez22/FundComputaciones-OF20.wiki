@@ -48,8 +48,13 @@ gener <- 0
 altura <- 0
 volumen <- 0
 pi <- 3.1416
+//Entrada de datos//
+<<Ingresar el valor de la generatriz
+>>gener
+<<Ingresar el radio del cono
+>>radio
 //Proceso de Datos//
-gener <- (((altura * altura)-(radio * radio))^(0.5))
+altura <- (((gener * gener)-(radio * radio))^(0.5))
 volumen <- ( pi * (radio * radio) * altura)/3
 //Salida de Datos//
 <<"La volumen del cono es:" + longitud
