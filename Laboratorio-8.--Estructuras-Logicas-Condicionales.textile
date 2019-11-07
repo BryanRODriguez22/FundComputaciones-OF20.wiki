@@ -352,16 +352,6 @@ Fin_Si
 FIN
 
 **8. La tolerancia de componentes críticos en un sistema se determina por la aplicación de acuerdo con la siguiente tabla:**
-|--------------------------|-------------------------------------------|
-| TITULO01                 |  TITULO02                                 |
-| Estado de Especificación |  Tolerancia                               |
-|--------------------------|-------------------------------------------|
-| CONTENIDO COLUMNA 1      |  CONTENIDO COLUMNA 2                      |
-| Exploración Espacial     |  Menor que 0.1%                           |
-| Grado Militar            |  Mayor que o igual a 0.1% y menor que 1%  |
-| Grado Comercial          |  Mayor que o igual a 1% y menor que 10%   |
-| Grado Juguete            |  Mayor que o igual a 10%                  |
-|--------------------------|-------------------------------------------|
 Usando esta información escriba un algoritmo que acepte la lectura de tolerancia de un componente y determine la especificación que debería asignarse al componente.
 **Entrada:** 0.02
 **Salida:** Exploración espacial
