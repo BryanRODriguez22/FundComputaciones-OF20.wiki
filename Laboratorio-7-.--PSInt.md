@@ -1,0 +1,1 @@
+![](https://github.com/BryanRODriguez22/FundComputaciones-OF20/tree/master/EjerciPsInt)
