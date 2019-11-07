@@ -1,0 +1,227 @@
+3.10.1 Condicionales
+## **1.Escriba instrucciones Si-Sino apropiadas para cada una de las siguientes condiciones:**
+
+**a) Si un ´angulo es igual a 90 grados, imprima el mensaje “El ´angulo es un´angulo recto”; de lo contrario imprima el mensaje “El ´angulo no es un´angulo recto”.**
+
+INCIO
+//Declaración de Variables//
+ang,d(0-n)
+//Inicializacion de variables//
+ang <- 0
+//Entrada de Datos//
+<<Ingresar el valor del angulo
+>>ang
+//Proceso de Datos//
+Si(ang==90),entonces
+    <<"El angulo" + ang + "es un angulo recto"
+SiNo
+    <<"El angulo" + ang + " no es un angulo recto "
+Fin_si
+FIN
+
+**b) Si la temperatura está por encima de 100 grados, despliegue el mensaje “arriba del punto de ebullición del agua”; de lo contrario despliegue el mensaje “abajo del punto de ebullición del agua”.**
+
+INICIO
+//Declaración de Variables//
+agua, d(0-n)
+//Inicialiazacion de Variables//
+agua <- 0
+//Entrada de Datos//
+<<Ingrese la temperatura del agua
+>>agua
+//Proceso de Datos//
+Si(agua >= 100), entonces
+   <<"Arriba del punto de ebullición del agua"
+SiNo
+   <<“Abajo del punto de ebullición del agua”
+Fin_si
+FIN
+
+**c) Si el número es positivo, sume al número sumpos, sino sume el número a sumneg.**
+INICIO
+//Declaracion de Variables//
+num1,nt,d(0-n)
+//Inicializacion de Variables//
+num1 <- 0
+nt <- 0
+//Entrada de Datos//
+<<Ingrese el numero
+>>num1
+//Proceso de Datos//
+Si(num1>0), entonces
+   nt <- num1 + sumpos
+SiNo
+   nt <- num1 + sumneg
+Fin_si
+FIN
+
+**d) Si la pendiente es menor que 0.5, fije la variable flag en 0; de lo contrario fijar flag en 1.**
+INCIO 
+//Declaración de Variables//
+pen,d(0-n)
+flag <- i(0-1)
+//Inicializacion de Variables//
+pen <- 0
+//Entrada de Datos//
+<<Ingrese la pendiente
+>>pen
+//Proceso de Datos//
+Si(pen < 0.5),entonces
+  flag <- 0
+SiNo
+  flag <- 1
+Fin_si
+FIN
+
+**e) Si la edad es mayor que 18, muestre el mensaje “La persona es mayor de edad”; en caso contrario, muestre “La persona es menor de edad”.**
+INICIO
+//Declaracion de Variables//
+edad,i(0_n)
+//Inicializacion de Variables//
+edad <- 0
+//Entrada de Datos//
+<<Ingresar la edad
+>>edad
+//Proceso de Datos//
+Si(edad > 18), entonces
+   <<“La persona es mayor de edad"
+SiNo
+   <<“La persona es menor de edad”
+Fin_Si
+FIN
+
+**f ) Si el ingreso es ‘F’, muestre el mensaje “Es una mujer”; en caso contrario,“Es un hombre”.**
+INICIO
+//Declaracion de Variables//
+gen x(1)
+//Inicializacion de Variables//
+gen <- 0
+//Entrada de datos//
+<<Ingrese la letra (F) si es una mujer , o una letra (M) si es hombre
+>>gen
+//Proceso de Datos//
+Si(gen == F), entonces
+  <<“Es una mujer”
+SiNo
+  <<“Es un hombre”
+Fin_Si
+FIN
+
+**g) Si la diferencia entre voltios1 y voltios2 es menor que 0.001, fije la variable aprox en 0, de lo contrario calcule aprox como la cantidad (voltios1 −voltios2)/2.0.**
+
+INICIO
+//Declaracion de Variables//
+volt1,volt2,aprox,d(0-n)
+//Inicializacion de Variables//
+volt1 <- 0
+volt2 <- 0
+aprox <- 0
+//Entrada de datos//
+<<Ingrese el primer voltaje
+>>volt1
+<<Ingrese el segundo voltaje
+>>volt2
+//Proceso de Datos//
+Si((volt1-volt2)< 0.001), entonces
+  aprox <- 0
+SiNo
+  aprox <- (volt1 − volt2)/2.0
+Fin_Si
+FIN
+
+**h) Si la frecuencia es superior a 60, despliegue el mensaje “La frecuencia es demasiado alta”.**
+INICIO
+//Declaracion de Variables//
+frec, d(0-n)
+//Inicializacion de Variables//
+frec <- 0
+//Entrada de Datos//
+<<Ingresar la frecuencia
+>>frec
+//Proceso de Datos//
+Si(frec > 60), entonces
+  <<“La frecuencia es demasiada alta”
+Fin_si
+FIN
+
+**h) Si la diferencia entre temp1 y temp2 excede 2.4, calcule error como (temp1 − temp2) ∗ 0.01.**
+INICIO
+//Declaracion de Variables//
+tem1,tem2,error,d(0-n)
+//Inicializacion de Variables//
+tem1 <- 0
+tem2 <- 0
+error <- 0
+//Entrada de Datos//
+<<Ingrese la primera temperatura
+>>tem1
+<<Ingrese la segunda temperatura
+>>tem2
+//Proceso de Datos//
+Si((tem1 - tem2)> 2.4), entonces
+  error <- ((tem1 - tem2)* 0.01)
+Fin_si
+FIN
+
+**j ) Si la diferencia entre teorico y experimental excede en 5, calcule error como (teorico − experimental) ∗ 100/teorico.**
+INICIO
+//Declaracion de Variables//
+teo,expe,error,d(0-n)
+//Inicializacion de Variables//
+teo <- 0
+expe <- 0
+error <- 0
+//Entrada de Datos//
+<<Ingrese el valor de teórico
+>>teo
+<<Ingrese el valor de experimental
+>>expe
+//Proceso de Datos//
+Si((teo - expe)> 5), entonces
+  error <- ((teo - expe)* 100/teo)
+Fin_si
+FIN
+
+**k) Si x es mayor que y y z es menor que 20, lea un valor para p.**
+INICIO
+//Declaracion de Variables//
+x,y,z,p,d(0-n)
+//Inicializacion de Variables//
+x <- 0
+y <- 0
+z <- 0
+p <- 0
+//Entrada de Datos//
+<<Ingrese el valor de x
+>>x
+<<Ingrese el valor de y
+>>y
+<<Ingrese el valor de z
+>>z
+//Proceso de Datos//
+Si(x > y), entonces
+  Si(z<20), entonces
+     <<Ingrese el valor de p
+     >>p
+  Fin_si
+Fin_Si
+FIN
+
+**l ) Si la distancia es mayor que 20 y es menor que 35, lea un valor para tiempo.**
+INICIO
+//Declaracion de variables//
+dis ,d(0-n)
+//Inicializacion de Variables//
+dis <- 0
+//Entrada de Datos//
+<<Ingrese la distancia
+>>dis
+//Proceso de Datos//
+Si(dis > 20),entonces
+  Si(dis < 35), entonces
+      <<Ingrese el tiempo
+      >>p
+  Fin_si
+Fin_si
+FIN
+
