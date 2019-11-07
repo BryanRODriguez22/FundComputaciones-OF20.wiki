@@ -491,6 +491,7 @@ num3 <- 0
 <<Ingrese el tercer numero
 >>num3
 //Proceso de Datos//
+Si(num1/
 
  
 
