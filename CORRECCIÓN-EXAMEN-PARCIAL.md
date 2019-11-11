@@ -1,4 +1,6 @@
-#CORRECCIÓN EXAMEN PARCIAL.#
+# # # ## ### **_`* 1. 
+***
+`_**#CORRECCIÓN EXAMEN PARCIAL.#
 **21.Realice la representación del siguiente dominio.**
 Representar una clave de 13 dígitos, 5 son letra, y 8 número a excepción de los números 3 ,5 y 7.
 
@@ -12,7 +14,7 @@ clave=[(5)(A-Z)(a-z),(8)((O-n)(¡3,5,7))]
 {[ F ] ^  [ F ]}
 { F}
 
-**23.Identifique las variables del siguiente enunciado y desarrollar, algoritmos orientado a datos, miniespecificación y prueba de escritorio del siguiente ejercicio.
+**23.Identifique las variables del siguiente enunciado y desarrollar, algoritmos orientado a datos, miniespecificación y prueba de escritorio del siguiente ejercicio.**
 Una librería vende libros bajo las siguientes condiciones: si el cliente es tipo 1 (docente) se le descuenta el 30 % , si el cliente es el tipo 2(estudiante) se le descuenta el 20 % y si el cliente es de tipo 3 se le descuenta el 10%. Cuando el cliente realiza la compra, se debe ingresar: el nombre del cliente (1,2,3), la cantidad de libros y el costo del libro. Al final del proceso se debe presentar: nombre del cliente, total a pagar, y neto a pagar.
 ![TABLA](https://github.com/BryanRODriguez22/FundComputaciones-OF20/blob/master/Examne/TABLA%2023.png)
 INICIO
@@ -66,7 +68,7 @@ bus <- 0
 ![24](https://github.com/BryanRODriguez22/FundComputaciones-OF20/blob/master/Examne/EJERCICIO%2024.png)
 FIN
 
-**25.Analice, desarrolle la miniespecificacion y realice una prueba de escritorio para el siguiente ejercicio.
+**25.Analice, desarrolle la miniespecificacion y realice una prueba de escritorio para el siguiente ejercicio.**
 Dado el numero que se ingresa por el teclado se debe verificar si el numero es : (a) par o impar ,(b) positivo o negativo.
 ***Datos de entrada: -5***
 ***Salida: El numero -5 es impar***
