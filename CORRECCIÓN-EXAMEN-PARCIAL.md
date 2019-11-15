@@ -1,6 +1,4 @@
-# # # ## ### **_`* 1. 
-***
-`_**#CORRECCIÓN EXAMEN PARCIAL.#
+# CORRECCIÓN EXAMEN PARCIAL.#
 **21.Realice la representación del siguiente dominio.**
 Representar una clave de 13 dígitos, 5 son letra, y 8 número a excepción de los números 3 ,5 y 7.
 
