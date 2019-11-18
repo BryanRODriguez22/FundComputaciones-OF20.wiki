@@ -6,35 +6,37 @@ Dia,i(1-7)
 //Inicializacion de variables//
 Dia <- 0
 //Entrada de datos//
-<<"Ingrese un numero del 1 al 7"
->>Dia
+<"Ingrese un numero del 1 al 7"
+>Dia
 //Proceso de Datos//
 Dependiendo de (Dia)haga
-  Si(Dia==1)entonces
-  <<"El numero que ingreso corresponde al Día Domingo"
-  Fin_Si
-  Si(Dia==2)entonces
-  <<"El numero que ingreso corresponde al Día Lunes"
-  Fin_Si
-  Si(Dia==3)entonces
-  <<"El numero que ingreso corresponde al Día Martes"
-  Fin_Si
-  Si(Dia==4)entonces
-  <<"El numero que ingreso corresponde al Día Miércoles"
-  Fin_Si
-  Si(Dia==5)entonces
-  <<"El numero que ingreso corresponde al Dia Jueves"
-  Fin_Si
-  Si(Dia==6)entonces
-  <<"El numero que ingreso corresponde al Dia Viernes"
-  Fin_Si
-  Si(Dia==7)entonces
-  <<"El numero que ingreso corresponde al Dia Sábado"
-  Fin_Si
+
+Si(Dia==1)entonces
+<"El numero que ingreso corresponde al Día Domingo"
+Fin_Si
+Si(Dia==2)entonces
+<"El numero que ingreso corresponde al Día Lunes"
+Fin_Si
+Si(Dia==3)entonces
+<"El numero que ingreso corresponde al Día Martes"
+Fin_Si
+Si(Dia==4)entonces
+<"El numero que ingreso corresponde al Día Miércoles"
+Fin_Si
+Si(Dia==5)entonces
+<"El numero que ingreso corresponde al Dia Jueves"
+Fin_Si
+Si(Dia==6)entonces
+<"El numero que ingreso corresponde al Dia Viernes"
+Fin_Si
+Si(Dia==7)entonces
+<"El numero que ingreso corresponde al Dia Sábado"
+Fin_Si
+
 Fin_Dependiendo de
-  Si(Dia>7)entonces
-  <<"El numero que ingreso es invalido"
-  Fin_Si
+Si(Dia>7)entonces
+<"El numero que ingreso es invalido"
+Fin_Si
 FIN.
 Ejercicio 2:
 
@@ -54,22 +56,25 @@ dine,,i(0-n)
 //Inicializacion de Variables//
 dine <- 0
 //Entrada de Datos//
-<<"Ingrese el dinero que posee actualmente"
->>dine
+<"Ingrese el dinero que posee actualmente"
+>dine
 //Proceso de Datos//
+
 Dependiendo de(dine)haga
+
 Si(dine>=50000)entonces
-<<"Usted puede acceder al Paquete A, que consta de una televisión, un modular, tres pares de zapatos, cinco camisas y cinco pantalones."
+<"Usted puede acceder al Paquete A, que consta de una televisión, un modular, tres pares de zapatos, cinco camisas y cinco pantalones."
 Fin_Si
 Si(dine<50000||dine>=20000)entonces
-<<"Usted puede acceder al Paquete B,que consta de una grabadora, tres pares de zapatos, cinco camisas y cinco pantalones."
+<"Usted puede acceder al Paquete B,que consta de una grabadora, tres pares de zapatos, cinco camisas y cinco pantalones."
 Fin_Si
 Si(dine<20000||dine>=10000)entonces
-<<"Usted puede acceder al Paquete C,que consta de dos pares de zapatos, tres camisas y tres pantalones."
+<"Usted puede acceder al Paquete C,que consta de dos pares de zapatos, tres camisas y tres pantalones."
 Fin_Si
 Si(dine<10000)entonces
-<<"Usted puede acceder al Paquete D,que consta de un par de zapatos, dos camisas y dos pantalones."
+<"Usted puede acceder al Paquete D,que consta de un par de zapatos, dos camisas y dos pantalones."
 Fin_Si
+
 Fin_DependiendoDe
 FIN
 
