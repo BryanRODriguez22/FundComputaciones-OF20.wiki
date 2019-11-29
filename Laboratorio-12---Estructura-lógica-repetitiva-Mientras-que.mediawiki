@@ -1,4 +1,4 @@
-# Desarrollar la miniespecificación y prueba de escritorio de los siguientes ejercicios utilice la estructuras Mientras-que:
+Desarrollar la miniespecificación y prueba de escritorio de los siguientes ejercicios utilice la estructuras Mientras-que:
 # Diseñe una miniespecificación que dé como salida todos los números pares del 2 al 100. Presentar cada número. 
 INICIO
        //Declaración de Variables//
@@ -7,10 +7,10 @@ INICIO
        <<”Ingrese el numero hasta el que se desea que se muestren los números pares”
        >>lim
      //Proceso de Datos//
-       Mientras que (c < lim)hacer
+   Mientras que (c < lim)hacer
        c<-c + 2
        << c
-       Fin_Mientras que
+   Fin_Mientras que
 FIN
 # Diseñe una miniespecificación  que dé como salida número en orden invertido del 25 al 0. Presentar cada número
 INICIO
@@ -19,10 +19,10 @@ INICIO
    //Inicializacion de variables//
       c<-25
   //Proceso de Datos//
-     Mientras que (c>=0)hacer
+ Mientras que (c>=0)hacer
     << lc
     c=c-1
-    Fin_MientrasQue
+ Fin_MientrasQue
 FIN
 # Diseñe una miniespecificación para Encontrar el número mayor de N números que ingrese el usuario.
 # Diseñe una miniespecificación para resolver lo siguiente: Un vendedor ha realizado N ventas y desea saber cuántas fueron por 10,000 o menos, cuántas fueron por más de 10,000 pero por menos de 20,000, y cuánto fue el monto de las ventas de cada una y el monto global. Realice un algoritmo para determinar los totales.
@@ -36,11 +36,10 @@ INICIO
     <<Ingrese el número de ventas
     >>ven
    //Proceso de datos//
-    Mientras que (c<=ven)hacer
+Mientras que (c<=ven)hacer
    <<Ingrese el valor de la venta
    >>val
    c=c+1
-
    Si(val>=10000 )entonces
    sumaven1<-sumaven1 + val
    ven1<- ven1 +1
@@ -49,13 +48,16 @@ INICIO
    sumaven2<-sumaven2 + val
    ven2<- ven2 + 1
    Fin_Si
-   Fin_MientrasQue
+
+ Fin_MientrasQue
    vent<- ven1 + ven2
+
    //Salida de datos//
    << “Las ventas mayores a 10000 son: “ +, ven1+ “dólares”
    << “Las ventas mayores a 10000 pero menores a 20000 son:” +,ven2 +, “dólares”
    << “El monto global de las ventas es de:” +, vent +, “dólares”
 FIN
+
 # Realice una miniespecificación para leer las calificaciones de N alumnos y de- termine el número de aprobados y reprobados.
 INICIO
    //Declaracion de Variables//
@@ -66,18 +68,15 @@ INICIO
    //Entrada de Datos//
    <<”Ingrese el numero de estudiantes”
    >>est
-
    //Proceso de Datos// 
 Mientras que (c<est)hacer
    <<Ingrese el valor de la notas
    >>not
    c=c+1
-
    Si(not>=28)entonces
    aprob<-aprob+1
    Sino
    reprob<- reprob +1
-
    Fin_Si
 Fin_MientrasQue
   //Salida de Datos//
